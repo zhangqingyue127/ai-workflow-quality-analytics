@@ -34,6 +34,8 @@ The inventory command uses the Python standard library. Run the full suite with 
 
 ## Milestones
 
+The [V2 baseline audit](docs/v2_baseline_audit.md) records the source reconciliation and review-score sensitivity. See [V2 progress](docs/v2_progress.md) for executed checks and the pending M9 decision.
+
 | Milestone | Planned scope |
 | --- | --- |
 | M0 | Local setup, documentation, data preparation and smoke tests |
