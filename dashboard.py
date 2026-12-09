@@ -1,45 +1,19 @@
 import json
 from pathlib import Path
 
-import duckdb
+from workflow.business_ui import render
 import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / "artifacts/olist.duckdb"
-PAGES = ["订单概览", "物流与评价", "数据质量", "模型评测", "错误分析", "人工审核模拟"]
+PAGES = ["Executive Overview", "Business Analytics", "数据质量", "模型评测", "错误分析", "人工审核模拟"]
 st.set_page_config(page_title="电商售后分析", layout="wide")
 page = st.sidebar.radio("分析页面", PAGES)
 st.title(page)
 
 if page in PAGES[:2]:
-    if not DB.exists():
-        st.info("请先按 README 构建 DuckDB 订单库。")
-        st.stop()
-    with duckdb.connect(str(DB), read_only=True) as db:
-        states = db.sql("SELECT DISTINCT state FROM order_facts ORDER BY state").fetchall()
-        state = st.sidebar.selectbox("客户所在州", ["全部"] + [s for s, in states if s])
-        sql_filter = " WHERE (? = '全部' OR state = ?) "
-        if page == PAGES[0]:
-            monthly = db.execute("""
-                SELECT date_trunc('month', purchased) AS month, count(*) AS orders,
-                       sum(paid)::DOUBLE AS recorded_payments_brl
-                FROM order_facts """ + sql_filter + " GROUP BY month ORDER BY month",
-                [state, state]).df()
-            st.metric("订单数", f"{monthly.orders.sum():,}")
-            st.bar_chart(monthly, x="month", y="orders")
-            st.dataframe(monthly, hide_index=True)
-            st.caption("按下单月份统计。金额为记录支付额，含运费，未扣退款。")
-        else:
-            result = db.execute("""
-                SELECT CASE WHEN late THEN '延迟' ELSE '准时' END AS delivery,
-                       count(*) AS orders, count(score) AS reviewed, avg(score) AS mean_score,
-                       100*avg((score <= 2)::INT) AS low_score_pct
-                FROM order_facts """ + sql_filter + " AND late IS NOT NULL GROUP BY late ORDER BY late",
-                [state, state]).df()
-            st.dataframe(result, hide_index=True)
-            st.bar_chart(result, x="delivery", y="low_score_pct")
-            st.caption("按签收日和承诺日比较。同一订单先平均评价，均分不超过 2 即为低分。")
+    render(page, DB)
 elif page == PAGES[2]:
     st.markdown((ROOT / "docs/quality.md").read_text(encoding="utf-8"))
 else:

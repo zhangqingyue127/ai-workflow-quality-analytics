@@ -4,6 +4,8 @@ This project studies an e-commerce after-sales workflow. Real Olist records will
 
 ## Start the dashboard on Windows
 
+M9 adds **Executive Overview** and **Business Analytics**. Use the [H1 investigation guide](docs/h1-investigations.md) to compare purchase cohorts, explore delivery and review metrics, and save analyst-authored evidence. The remaining four V1 pages provide the quality report, synthetic model results, errors and workload simulation.
+
 The dashboard combines a DuckDB order analysis, an 18-rule quality audit and a three-way ticket-classification experiment. With the local raw CSVs and application dependencies in place:
 
 ```powershell
