@@ -1,0 +1,3 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+C01,U01,01001,sao paulo,SP
+C02,U02,20001,rio de janeiro,RJ

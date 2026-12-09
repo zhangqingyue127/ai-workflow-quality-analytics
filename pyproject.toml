@@ -1,0 +1,15 @@
+[project]
+name = "ai-workflow-quality-analytics"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "E-commerce after-sales workflow quality and evaluation"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = ["workflow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

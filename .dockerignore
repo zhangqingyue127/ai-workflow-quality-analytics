@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!workflow/
+!workflow/*.py
+!sql/
+!sql/*.sql
+!data/
+!data/synthetic/
+!data/synthetic/*.csv
+!data/evaluation/
+!data/evaluation/*.jsonl
+!docs/
+!docs/**
+!dashboard.py

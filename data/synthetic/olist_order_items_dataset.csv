@@ -1,0 +1,4 @@
+order_id,order_item_id,product_id,seller_id,price,freight_value
+O01,1,P01,S01,35.00,5.00
+O01,2,P02,S01,10.00,2.00
+O02,1,P01,S01,35.00,7.00

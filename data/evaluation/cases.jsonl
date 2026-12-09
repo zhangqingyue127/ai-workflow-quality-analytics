@@ -1,0 +1,150 @@
+{"case_id":"S001","split":"dev","text":"Where is my parcel?","order_id":"SIM001","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S002","split":"dev","text":"Can I get a tracking number?","order_id":"SIM002","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S003","split":"dev","text":"Please share the shipment status.","order_id":"SIM003","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S004","split":"dev","text":"How can I follow my delivery?","order_id":"SIM004","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S005","split":"dev","text":"Show me the latest carrier scan.","order_id":"SIM005","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S006","split":"dev","text":"Which courier has my parcel?","order_id":"SIM006","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S007","split":"dev","text":"I need the shipping reference.","order_id":"SIM007","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S008","split":"dev","text":"Is there a tracking link?","order_id":"SIM008","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S009","split":"dev","text":"When should I expect the box?","order_id":"SIM009","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S010","split":"dev","text":"Has the package left the warehouse?","order_id":"SIM010","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S011","split":"dev","text":"I lost my tracking email.","order_id":"SIM011","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S012","split":"dev","text":"Can you locate my shipment?","order_id":"SIM012","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S013","split":"dev","text":"What is the expected arrival date?","order_id":"SIM013","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S014","split":"dev","text":"Has the courier collected my order?","order_id":"SIM014","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S015","split":"dev","text":"Which depot has the package now?","order_id":"SIM015","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S016","split":"test","text":"The tracking page has no updates.","order_id":"SIM016","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S017","split":"test","text":"Has my box reached my city yet?","order_id":"SIM017","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S018","split":"test","text":"Where can I see the shipping progress?","order_id":"SIM018","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S019","split":"test","text":"I want to follow the courier online.","order_id":"SIM019","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S020","split":"test","text":"Is my order in transit yet?","order_id":"SIM020","status":"shipped","intent":"tracking","action":"show_status"}
+{"case_id":"S021","split":"test","text":"Can I see where the driver last scanned it?","order_id":"SIM021","status":"delivered","intent":"tracking","action":"show_status"}
+{"case_id":"S022","split":"test","text":"What day should I be home for delivery?","order_id":"SIM022","status":"processing","intent":"tracking","action":"show_status"}
+{"case_id":"S023","split":"dev","text":"My delivery is overdue.","order_id":"SIM023","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S024","split":"dev","text":"It is past the promised date.","order_id":"SIM024","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S025","split":"dev","text":"My package is three days late.","order_id":"SIM025","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S026","split":"dev","text":"The delivery window has passed.","order_id":"SIM026","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S027","split":"dev","text":"Yesterday was the deadline and nothing came.","order_id":"SIM027","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S028","split":"dev","text":"The parcel missed its delivery date.","order_id":"SIM028","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S029","split":"dev","text":"My order has been delayed again.","order_id":"SIM029","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S030","split":"dev","text":"It's a week beyond the estimate.","order_id":"SIM030","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S031","split":"dev","text":"The courier missed the scheduled day.","order_id":"SIM031","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S032","split":"dev","text":"Why is delivery taking longer than promised?","order_id":"SIM032","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S033","split":"dev","text":"Nothing came by the agreed date.","order_id":"SIM033","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S034","split":"dev","text":"It should have been here last Friday.","order_id":"SIM034","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S035","split":"dev","text":"The deadline passed without a delivery.","order_id":"SIM035","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S036","split":"dev","text":"My parcel is late; please investigate.","order_id":"SIM036","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S037","split":"dev","text":"The item failed to arrive on time.","order_id":"SIM037","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S038","split":"test","text":"Still waiting two days after the due date.","order_id":"SIM038","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S039","split":"test","text":"You promised Monday and today is Thursday.","order_id":"SIM039","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S040","split":"test","text":"The estimated arrival date was last week.","order_id":"SIM040","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S041","split":"test","text":"Can someone investigate my overdue box?","order_id":"SIM041","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S042","split":"test","text":"I waited all day yesterday as agreed; still no package.","order_id":"SIM042","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S043","split":"test","text":"Why did you miss my delivery window?","order_id":"SIM043","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S044","split":"test","text":"This should have arrived by now.","order_id":"SIM044","status":"shipped","intent":"late","action":"trace_delivery"}
+{"case_id":"S045","split":"dev","text":"Please cancel my order.","order_id":"SIM045","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S046","split":"dev","text":"Stop my purchase before it ships.","order_id":"SIM046","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S047","split":"dev","text":"I want to cancel this transaction.","order_id":"SIM047","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S048","split":"dev","text":"Can you prevent dispatch?","order_id":"SIM048","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S049","split":"dev","text":"I placed the order by mistake; cancel it.","order_id":"SIM049","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S050","split":"dev","text":"Please withdraw my order.","order_id":"SIM050","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S051","split":"dev","text":"Don't send the package.","order_id":"SIM051","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S052","split":"dev","text":"Cancel the duplicate order I placed.","order_id":"SIM052","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S053","split":"dev","text":"I no longer need this; stop shipment.","order_id":"SIM053","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S054","split":"dev","text":"Please void this purchase.","order_id":"SIM054","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S055","split":"dev","text":"Is cancellation still possible?","order_id":"SIM055","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S056","split":"dev","text":"I ordered the wrong size; cancel before shipping.","order_id":"SIM056","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S057","split":"dev","text":"Can you stop fulfillment?","order_id":"SIM057","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S058","split":"dev","text":"Cancel it before the courier collects it.","order_id":"SIM058","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S059","split":"dev","text":"Please call off the order.","order_id":"SIM059","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S060","split":"test","text":"I changed my mind; please don't dispatch.","order_id":"SIM060","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S061","split":"test","text":"Can the warehouse halt my purchase?","order_id":"SIM061","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S062","split":"test","text":"I want to undo this order.","order_id":"SIM062","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S063","split":"test","text":"Please cancel even if it has been packed.","order_id":"SIM063","status":"processing","intent":"cancel","action":"request_cancel"}
+{"case_id":"S064","split":"test","text":"Don't ship this box to me.","order_id":"SIM064","status":"shipped","intent":"cancel","action":"review_cancel"}
+{"case_id":"S065","split":"test","text":"Is it too late to call the order off?","order_id":"SIM065","status":"delivered","intent":"cancel","action":"review_cancel"}
+{"case_id":"S066","split":"dev","text":"I want to return this item.","order_id":"SIM066","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S067","split":"dev","text":"How do I get a refund?","order_id":"SIM067","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S068","split":"dev","text":"Can I send this purchase back?","order_id":"SIM068","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S069","split":"dev","text":"Please provide a return label.","order_id":"SIM069","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S070","split":"dev","text":"I need the money back for my return.","order_id":"SIM070","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S071","split":"dev","text":"Where is my refund?","order_id":"SIM071","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S072","split":"dev","text":"I would like to request a return.","order_id":"SIM072","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S073","split":"dev","text":"Is this purchase eligible for return?","order_id":"SIM073","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S074","split":"dev","text":"Please explain the refund process.","order_id":"SIM074","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S075","split":"dev","text":"How long does a reimbursement take?","order_id":"SIM075","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S076","split":"dev","text":"The product doesn't fit; how do I return it?","order_id":"SIM076","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S077","split":"dev","text":"Where do I post the return parcel?","order_id":"SIM077","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S078","split":"dev","text":"I mailed it back; when will I be reimbursed?","order_id":"SIM078","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S079","split":"dev","text":"Can you check my return request?","order_id":"SIM079","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S080","split":"dev","text":"Please tell me how to send it back.","order_id":"SIM080","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S081","split":"test","text":"I sent the item back a week ago; where is my money?","order_id":"SIM081","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S082","split":"test","text":"Can you issue a postage label for my return?","order_id":"SIM082","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S083","split":"test","text":"I'd like my money back for this purchase.","order_id":"SIM083","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S084","split":"test","text":"How do I start a return after delivery?","order_id":"SIM084","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S085","split":"test","text":"Will my reimbursement go to the original card?","order_id":"SIM085","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S086","split":"test","text":"I decided to send it back; what's the next step?","order_id":"SIM086","status":"delivered","intent":"refund","action":"review_return"}
+{"case_id":"S087","split":"dev","text":"My item arrived broken.","order_id":"SIM087","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S088","split":"dev","text":"The glass is cracked.","order_id":"SIM088","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S089","split":"dev","text":"The product was damaged in transit.","order_id":"SIM089","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S090","split":"dev","text":"My new lamp is shattered.","order_id":"SIM090","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S091","split":"dev","text":"The screen has a deep scratch.","order_id":"SIM091","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S092","split":"dev","text":"The case arrived dented.","order_id":"SIM092","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S093","split":"dev","text":"There is a tear in the fabric.","order_id":"SIM093","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S094","split":"dev","text":"The lid broke during shipment.","order_id":"SIM094","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S095","split":"dev","text":"The keyboard arrived with broken keys.","order_id":"SIM095","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S096","split":"dev","text":"The vase came in pieces.","order_id":"SIM096","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S097","split":"dev","text":"The frame is bent.","order_id":"SIM097","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S098","split":"dev","text":"There's a crack across the bowl.","order_id":"SIM098","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S099","split":"dev","text":"My parcel arrived crushed and the item is damaged.","order_id":"SIM099","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S100","split":"dev","text":"The handle snapped off in the box.","order_id":"SIM100","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S101","split":"dev","text":"This arrived with a chipped edge.","order_id":"SIM101","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S102","split":"test","text":"The plate was in fragments when I opened the parcel.","order_id":"SIM102","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S103","split":"test","text":"There is a split down the side of the casing.","order_id":"SIM103","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S104","split":"test","text":"The product inside the intact box is smashed.","order_id":"SIM104","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S105","split":"test","text":"My new monitor has a cracked panel.","order_id":"SIM105","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S106","split":"test","text":"The corner was chipped on arrival.","order_id":"SIM106","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S107","split":"test","text":"The item was soaked and ruined in transit.","order_id":"SIM107","status":"delivered","intent":"damage","action":"request_evidence"}
+{"case_id":"S108","split":"dev","text":"You sent the wrong item.","order_id":"SIM108","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S109","split":"dev","text":"I received blue instead of red.","order_id":"SIM109","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S110","split":"dev","text":"One item is missing from my order.","order_id":"SIM110","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S111","split":"dev","text":"I ordered shoes and received a shirt.","order_id":"SIM111","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S112","split":"dev","text":"The parcel is missing an accessory.","order_id":"SIM112","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S113","split":"dev","text":"Only one of the two items arrived.","order_id":"SIM113","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S114","split":"dev","text":"The wrong size was delivered.","order_id":"SIM114","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S115","split":"dev","text":"An item is missing from the box.","order_id":"SIM115","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S116","split":"dev","text":"This isn't the model I ordered.","order_id":"SIM116","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S117","split":"dev","text":"The box contained someone else's item.","order_id":"SIM117","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S118","split":"dev","text":"The product color doesn't match my order.","order_id":"SIM118","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S119","split":"dev","text":"A cable was left out of the package.","order_id":"SIM119","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S120","split":"dev","text":"I received a different brand.","order_id":"SIM120","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S121","split":"dev","text":"The shipment was short one unit.","order_id":"SIM121","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S122","split":"dev","text":"The product in the box is incorrect.","order_id":"SIM122","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S123","split":"test","text":"I paid for three bottles and got two.","order_id":"SIM123","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S124","split":"test","text":"The headphones I ordered were replaced by a charger.","order_id":"SIM124","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S125","split":"test","text":"The box arrived empty.","order_id":"SIM125","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S126","split":"test","text":"I selected medium but the label says small.","order_id":"SIM126","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S127","split":"test","text":"The matching lid wasn't in the carton.","order_id":"SIM127","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S128","split":"test","text":"I was sent a completely different product.","order_id":"SIM128","status":"delivered","intent":"wrong","action":"verify_contents"}
+{"case_id":"S129","split":"dev","text":"I was charged twice.","order_id":"SIM129","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S130","split":"dev","text":"The invoice amount is wrong.","order_id":"SIM130","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S131","split":"dev","text":"My card shows a duplicate charge.","order_id":"SIM131","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S132","split":"dev","text":"Why was I billed extra?","order_id":"SIM132","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S133","split":"dev","text":"There is an unexpected payment on my statement.","order_id":"SIM133","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S134","split":"dev","text":"Can you check the payment amount?","order_id":"SIM134","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S135","split":"dev","text":"I need a copy of the invoice.","order_id":"SIM135","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S136","split":"dev","text":"The receipt shows the wrong total.","order_id":"SIM136","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S137","split":"dev","text":"The checkout price differs from my bill.","order_id":"SIM137","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S138","split":"dev","text":"How many installments was I charged?","order_id":"SIM138","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S139","split":"dev","text":"My credit card shows two debits.","order_id":"SIM139","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S140","split":"dev","text":"The voucher was ignored on my invoice.","order_id":"SIM140","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S141","split":"dev","text":"There's an unexplained fee on my bill.","order_id":"SIM141","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S142","split":"dev","text":"My payment receipt never arrived.","order_id":"SIM142","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S143","split":"dev","text":"Please explain the freight charge.","order_id":"SIM143","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S144","split":"test","text":"I see two identical card entries for one purchase.","order_id":"SIM144","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S145","split":"test","text":"Why is my statement higher than the receipt?","order_id":"SIM145","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S146","split":"test","text":"Can I get a breakdown of the amount billed?","order_id":"SIM146","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S147","split":"test","text":"The tax on my invoice looks wrong.","order_id":"SIM147","status":"processing","intent":"billing","action":"review_payment"}
+{"case_id":"S148","split":"test","text":"I need proof of payment.","order_id":"SIM148","status":"shipped","intent":"billing","action":"review_payment"}
+{"case_id":"S149","split":"test","text":"My bank deducted the purchase amount twice.","order_id":"SIM149","status":"delivered","intent":"billing","action":"review_payment"}
+{"case_id":"S150","split":"test","text":"How was the shipping fee calculated?","order_id":"SIM150","status":"processing","intent":"billing","action":"review_payment"}
