@@ -1,5 +1,9 @@
 # AI Business Workflow V2 · 电商履约分析与售后 AI 评测
 
+**[打开交互演示 · Open the live dashboard](https://zhangqingyue127.github.io/ai-workflow-quality-analytics/)**
+
+在线展示页支持按下单月份和客户所在州筛选订单，查看延迟率、低分评价率和各州延迟订单量。完整的六个工作台可按下方说明在本机运行。
+
 V2 用 DuckDB 和 SQL 分析巴西 Olist 订单，支持从履约指标下钻到州、卖家和脱敏订单。历史数据中，96,470 笔订单符合延迟率口径，其中 6,534 笔延迟。独立的合成售后工单用于模型评测。工程功能已交付至 M13，人工复核和发布签字仍待完成。
 
 V2 combines order-level delivery analysis with data quality investigations and after-sales AI evaluation. The dashboard has six workspaces and supports Chinese and English. [V2 progress](docs/v2_progress.md) · [操作指南 / Operating guide](docs/v2_operations.md) · [Automated test results](docs/qa/latest.json)
