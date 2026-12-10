@@ -125,8 +125,8 @@
       "numerator": "correct intent, action, schema, evidence and review disposition",
       "denominator": "all scheduled cases including failed or timed-out attempts",
       "units": "percent",
-      "source": null,
-      "coverage": "unavailable",
+      "source": "workflow/benchmark.py and artifacts/operations.sqlite",
+      "coverage": "Requires recorded V2 events and a nonzero eligible denominator.",
       "exclusions": "Exclude other benchmarks and demo modes; retain scheduled failures in all-case denominators.",
       "caveats": "V1 facts_ok checks only copied order ID and state."
     },
@@ -141,7 +141,7 @@
       "numerator": "incorrect or noncompliant automatically handled cases",
       "denominator": "all automatically handled cases",
       "units": "percent",
-      "source": null,
+      "source": "workflow/benchmark.py and artifacts/operations.sqlite",
       "coverage": "V1 action-error proxy: rules 5/8, basic 4/8, enhanced 0/0 (NA)",
       "exclusions": "Exclude other benchmarks and demo modes; retain scheduled failures in all-case denominators.",
       "caveats": "Full measure needs a frozen policy and evidence checks."
@@ -157,8 +157,8 @@
       "numerator": "gold-review cases predicted for review",
       "denominator": "gold-review cases",
       "units": "percent",
-      "source": null,
-      "coverage": "unavailable",
+      "source": "workflow/benchmark.py and artifacts/operations.sqlite",
+      "coverage": "Requires recorded V2 events and a nonzero eligible denominator.",
       "exclusions": "Exclude other benchmarks and demo modes; retain scheduled failures in all-case denominators.",
       "caveats": "V1 has predicted needs_review but lacks independently reviewed required-routing labels."
     },
@@ -173,7 +173,7 @@
       "numerator": "eligible cases routed automatically",
       "denominator": "all scheduled cases",
       "units": "percent",
-      "source": "docs/evaluation/*.json rows.needs_review; workflow/service.py",
+      "source": "docs/evaluation/*.json rows.needs_review; workflow/service.py; workflow/benchmark.py and artifacts/operations.sqlite",
       "coverage": "V1 completed-case proxy: 8/45, 8/45, 0/45 (rules, basic, enhanced)",
       "exclusions": "Exclude other benchmarks and demo modes; retain scheduled failures in all-case denominators.",
       "caveats": "V2 requires a schedule manifest and failure records."
@@ -189,8 +189,8 @@
       "numerator": "completed human reviews marked corrected",
       "denominator": "completed prediction reviews in the sampled run",
       "units": "percent",
-      "source": null,
-      "coverage": "unavailable",
+      "source": "workflow/benchmark.py and artifacts/operations.sqlite",
+      "coverage": "Requires recorded V2 events and a nonzero eligible denominator.",
       "exclusions": "Exclude incomplete or simulated reviews from human outcomes.",
       "caveats": "Requires identified review events and sample definition."
     },
@@ -205,8 +205,8 @@
       "numerator": "confirmed defects with closure and verification evidence",
       "denominator": "confirmed defects in specified cohort",
       "units": "percent",
-      "source": null,
-      "coverage": "unavailable",
+      "source": "workflow/operations.py",
+      "coverage": "Requires recorded V2 events and a nonzero eligible denominator.",
       "exclusions": "Exclude incomplete or simulated reviews from human outcomes.",
       "caveats": "Declared closure requires linked verification; zero eligible yields NA."
     }

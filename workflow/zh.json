@@ -205,5 +205,7 @@
   "Current adverse order count": "本期受影响订单数",
   "Current adverse orders by segment (top ten)": "本期受影响订单数前十的分组",
   "index": "统计指标",
-  "delay_band": "延迟时长分组"
+  "delay_band": "延迟时长分组",
+  "Review Studio": "标注与人工复核",
+  "QA and Actions": "测试、行动与业务价值"
 }

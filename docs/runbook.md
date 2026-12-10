@@ -52,3 +52,5 @@ docker run --rm -p 127.0.0.1:8000:8000 -v workflow-data:/app/artifacts workflow-
 ```
 
 The GitHub Actions workflow builds a synthetic warehouse and runs pytest. Local testing uses the same entry points. The app and review queue are designed for a local demonstration.
+
+For the M10–M13 workspaces, local storage, frozen benchmark evaluation and QA receipt commands, see the [V2 operating guide](v2_operations.md).

@@ -36,6 +36,7 @@ LABELS = (
 
 @dataclass
 class Check:
+    capture: bool = False
     checked: int = 0
     flagged: int = 0
     examples: list = field(default_factory=list)
@@ -44,7 +45,7 @@ class Check:
         self.checked += 1
         if not ok:
             self.flagged += 1
-            if len(self.examples) < 3:
+            if self.capture or len(self.examples) < 3:
                 self.examples.append(key)
 
 
@@ -65,8 +66,8 @@ def timestamp(value):
         return None
 
 
-def audit(directory):
-    checks = [Check() for _ in LABELS]
+def audit(directory, capture=False):
+    checks = [Check(capture=capture) for _ in LABELS]
     seen = {table: set() for table in KEYS}
     totals = {table: defaultdict(Decimal) for table in ("order_items", "order_payments")}
     invalid_totals = set()

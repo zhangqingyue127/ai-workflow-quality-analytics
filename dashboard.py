@@ -14,8 +14,8 @@ PAGES = [
     "Business Analytics",
     "Data Quality",
     "Model Evaluation",
-    "Error Analysis",
-    "Review Workload",
+    "Review Studio",
+    "QA and Actions",
 ]
 
 st.set_page_config(page_title="经营分析 · Business Analytics", layout="wide")
@@ -30,12 +30,13 @@ def open_workbench():
 st.sidebar.button(
     bi("Open investigation workbench", "打开调查工作台"), on_click=open_workbench
 )
-page = st.sidebar.radio(tr("Workspace"), PAGES, key="workspace", format_func=formatter())
+page = st.sidebar.radio(
+    tr("Workspace"), PAGES, key="workspace", format_func=formatter()
+)
 st.title(tr(page))
 
-if page in PAGES[:2]:
-    render(page, DB)
-elif page == "Data Quality":
+
+def archived_quality():
     report = (ROOT / "docs/quality.md").read_text(encoding="utf-8")
     if chinese():
         from workflow.quality import LABELS
@@ -69,7 +70,9 @@ elif page == "Data Quality":
             "| 规则 | 检查内容 | 检查数 | 异常数 | 异常比例（%） | 示例记录（最多 3 条） |",
         )
     st.markdown(report)
-else:
+
+
+def archived_evaluation(section):
     runs = [
         json.loads(p.read_text(encoding="utf-8"))
         for p in sorted((ROOT / "docs/evaluation").glob("*.json"))
@@ -77,7 +80,7 @@ else:
     if not runs:
         st.info(bi("Run the test-set evaluation first.", "请先运行测试集评测。"))
         st.stop()
-    if page == "Model Evaluation":
+    if section == "Model Evaluation":
         comparison = display_frame(
             pd.DataFrame(
                 [
@@ -105,7 +108,7 @@ else:
             key="evaluation_method",
         )
         rows = pd.DataFrame(next(r["rows"] for r in runs if r["mode"] == run))
-        if page == "Error Analysis":
+        if section == "Error Analysis":
             cases = pd.read_json(ROOT / "data/evaluation/cases.jsonl", lines=True)
             errors = rows.loc[rows.expected != rows.intent].merge(
                 cases[["case_id", "text"]], on="case_id"
@@ -157,3 +160,45 @@ else:
                     "模拟假设线上意图分布与测试集一致，忽略返工及模型成本。",
                 )
             )
+
+
+if "operations_notice" in st.session_state:
+    st.success(st.session_state.pop("operations_notice"))
+if page in PAGES[:2]:
+    render(page, DB)
+elif page == "Data Quality":
+    from workflow import quality_ui
+
+    quality_ui.render()
+    with st.expander(bi("Archived V1 audit", "V1 归档审计")):
+        archived_quality()
+elif page == "Review Studio":
+    from workflow import studio_ui
+
+    studio_ui.render()
+elif page == "Model Evaluation":
+    from workflow import release_ui
+
+    section = st.radio(
+        bi("Evaluation workspace", "评测内容"),
+        ["V2", "Model Evaluation", "Error Analysis"],
+        format_func=formatter(),
+        horizontal=True,
+    )
+    if section == "V2":
+        release_ui.render()
+    else:
+        archived_evaluation(section)
+        if section == "Model Evaluation":
+            release_ui.legacy(
+                [
+                    json.loads(p.read_text(encoding="utf-8"))
+                    for p in sorted((ROOT / "docs/evaluation").glob("*.json"))
+                ]
+            )
+else:
+    from workflow import qa_ui
+
+    qa_ui.render()
+    with st.expander(bi("Archived V1 workload simulation", "V1 工时模拟")):
+        archived_evaluation("Review Workload")

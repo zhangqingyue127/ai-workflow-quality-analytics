@@ -31,4 +31,8 @@ The owner authorized M9 with the latest valid review as the primary definition. 
 
 Final local regression: **40 tests and 21 subtests passed**, with the pre-existing Starlette test-client deprecation warning. Ruff checks passed for the new Python modules and test file.
 
-**Human gate H1:** complete three investigations using [the analyst instructions](h1-investigations.md). Quality adjudication and M10 remain pending.
+At the end of M9, H1 was open and M10 was pending.
+
+## M10–M13 engineering delivery
+
+The quality workbench, annotation studio, model comparison, QA and action tracking are implemented. Three H1 drafts are saved locally. Human adjudication, benchmark approval, blind output review, manual QA and release signoff remain open. See the [operating guide](v2_operations.md) for historical counts, fixture scope and reproduction, and the [test receipt](qa/latest.json) for automated checks.

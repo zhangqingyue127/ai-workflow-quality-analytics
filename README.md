@@ -8,7 +8,7 @@ This project studies an e-commerce after-sales workflow. Real Olist records will
 
 ## Start the dashboard on Windows
 
-M9 adds **Executive Overview** and **Business Analytics**. Use the [H1 investigation guide](docs/h1-investigations.md) to compare purchase cohorts, explore delivery and review metrics, and save analyst-authored evidence. The remaining four V1 pages provide the quality report, synthetic model results, errors and workload simulation.
+M9 adds **Executive Overview** and **Business Analytics**. Use the [H1 investigation guide](docs/h1-investigations.md) to compare purchase cohorts, explore delivery and review metrics, and save analyst-authored evidence. The other four workspaces cover data quality, annotation and blind review, model release evaluation, and QA and action tracking. The [M10–M13 guide](docs/v2_operations.md) describes the available evidence and how to reproduce it.
 
 The dashboard combines a DuckDB order analysis, an 18-rule quality audit and a three-way ticket-classification experiment. With the local raw CSVs and application dependencies in place:
 
@@ -40,7 +40,7 @@ The inventory command uses the Python standard library. Run the full suite with 
 
 ## Milestones
 
-The [V2 baseline audit](docs/v2_baseline_audit.md) records the source reconciliation and review-score sensitivity. See [V2 progress](docs/v2_progress.md) for executed checks and the pending M9 decision.
+The [V2 baseline audit](docs/v2_baseline_audit.md) records the source reconciliation and review-score sensitivity. See [V2 progress](docs/v2_progress.md) for executed checks and the current milestone status.
 
 | Milestone | Planned scope |
 | --- | --- |

@@ -10,8 +10,8 @@ PAGES = [
     "Business Analytics",
     "Data Quality",
     "Model Evaluation",
-    "Error Analysis",
-    "Review Workload",
+    "Review Studio",
+    "QA and Actions",
 ]
 
 
@@ -28,10 +28,10 @@ def test_page(page):
     app.sidebar.toggle[0].set_value(True).run()
     assert not app.exception
     assert app.title[0].value == page
-    if page == "Review Workload":
+    if page == "QA and Actions":
         app.number_input[0].set_value(500).run()
         assert not app.exception
-        assert len(app.metric) == 2
+        assert len(app.metric) >= 2
     if page == "Business Analytics":
         app.sidebar.button[0].click().run()
         assert not app.exception

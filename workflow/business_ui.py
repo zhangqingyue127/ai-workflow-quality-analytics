@@ -305,11 +305,16 @@ def render(page, database):
             f"{tr(mode)} · {digest[:12]} · 已保存 {len(saved)} 条调查",
         )
     )
-    st.sidebar.caption(
-        tr(
-            "Quality and QA review queue counts unavailable until their workspaces are implemented."
-        )
-    )
+    from workflow.ledger import Ledger
+    quality = Ledger(database.parent / "operations.sqlite", "quality-historical")
+    audits = [r for r in quality.entries("audit") if r["data"]["source"]==digest]
+    if audits:
+        report=audits[-1]["data"]
+        resolved={r["data"]["issue"] for r in quality.entries("quality_review") if r["data"]["version"]==report["version"] and r["data"]["resolved"]}
+        pending=sum(i["id"] not in resolved for i in report["issues"])
+        st.sidebar.caption(bi(f"Pending findings: {pending}",f"待处理质量异常：{pending}"))
+    defects=Ledger(database.parent / "operations.sqlite","operations").entries("defect")
+    st.sidebar.caption(bi("Open QA defects: ","待处理测试缺陷：")+str(sum(r["data"]["state"]!="closed" for r in defects)))
     if "saved_notice" in st.session_state:
         st.success(bi("Saved: ", "已保存：") + st.session_state.pop("saved_notice"))
     cur, ref, params = filters(df)
