@@ -1,0 +1,194 @@
+{
+  "timestamp": "2026-12-10T10:57:36.788225+00:00",
+  "base_commit": "a108f364d75eabd1da0e99e24f41eb9a6187a083",
+  "code_sha256": "6a2e4be6441902d32133edf852c15fff13c124e969cb733440670d5d512a7ae9",
+  "python": "3.14.6",
+  "platform": "Windows",
+  "exit_code": 0,
+  "tests": [
+    {
+      "test": "tests.test_bootstrap.BootstrapTests::test_entry_point",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_bootstrap.BootstrapTests::test_fixture_links",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_bootstrap.BootstrapTests::test_inventory",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_business::test_snapshot_and_backwards_compatible_sql",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_business::test_decomposition_and_pareto",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_business::test_investigation_reopen_revision_export",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_business::test_apply_reset_and_explicit_save_on_fixture",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_dashboard::test_page[Executive Overview]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_dashboard::test_page[Business Analytics]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_dashboard::test_page[Data Quality]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_dashboard::test_page[Model Evaluation]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_dashboard::test_page[Review Studio]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_dashboard::test_page[QA and Actions]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_operations_v2::test_ledger_retry_and_isolation",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_operations_v2::test_quality_injected_and_adjudication",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_operations_v2::test_blind_annotation_and_freeze",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_operations_v2::test_runs_and_paired_gates",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_operations_v2::test_defect_verification",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_operations_v2::test_workload_edges",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_quality.QualityTests::test_clean_fixture",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_quality.QualityTests::test_injected_defects",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_order_grain_and_repeat_build",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_split_and_reference_labels",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[Tracking link?-tracking]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[late delivery-late]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[cancel-cancel]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[send it back-refund]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[glass cracked-damage]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[missing item-wrong]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[invoice please-billing]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_intents[hello-unknown]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_text[]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_text[  ]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_text[message2]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_text[None]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_id[]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_id[a/b]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_id[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_invalid_id[ ]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_cancellation[processing-request_cancel]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_cancellation[shipped-review_cancel]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_cancellation[delivered-review_cancel]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_cancellation[canceled-review_cancel]",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_unknown_state",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_unrecognized_model_output_routed_for_review",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_workflow::test_review_lifecycle",
+      "status": "passed"
+    }
+  ]
+}
