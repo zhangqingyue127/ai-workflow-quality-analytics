@@ -1,5 +1,9 @@
 # AI Business Workflow – Data Quality, System Evaluation & Analytics
 
+看板默认中文。左侧 **English / 英文** 开关切换界面语言。要查看或保存调查，点击左侧 **打开调查工作台**，在 **打开已保存的调查** 中选择标题；填写后点击表单底部的 **保存调查**。切换语言前请先保存正在编辑的表单。
+
+The dashboard starts in Chinese. Use the **English / 英文** switch in the sidebar, then **Open investigation workbench** to create or reopen a draft. Save your form before switching languages. Original ticket messages and analyst notes retain their authored language.
+
 This project studies an e-commerce after-sales workflow. Real Olist records will support business analysis. Independently authored examples will support software tests and, in a later milestone, AI evaluation.
 
 ## Start the dashboard on Windows

@@ -2,6 +2,7 @@
 !requirements.txt
 !workflow/
 !workflow/*.py
+!workflow/zh.json
 !sql/
 !sql/*.sql
 !data/

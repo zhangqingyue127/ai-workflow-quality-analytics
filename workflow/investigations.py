@@ -116,16 +116,18 @@ def save(path, uid, version, title, state, fields, scope, evidence):
         )
 
 
-def export(row):
+def export(row, translate=str):
     fields = json.loads(row["fields"])
     text = [
         f"# {row['title']}",
-        f"Status: {row['status']}",
-        f"Scope: {row['scope']}",
-        f"Evidence SHA-256: {row['sha256']}",
-        "[Evidence chart](chart.svg) · [Aggregate evidence](evidence.json)",
+        f"{translate('Status')}: {translate(row['status'])}",
+        f"{translate('Scope')}: {row['scope']}",
+        f"{translate('Evidence SHA-256')}: {row['sha256']}",
+        f"[{translate('Evidence chart')}](chart.svg) · [{translate('Aggregate evidence')}](evidence.json)",
     ]
-    text.extend(f"## {k.replace('_', ' ').title()}\n\n{v}" for k, v in fields.items())
+    text.extend(
+        f"## {translate(k.replace('_', ' ').title())}\n\n{v}" for k, v in fields.items()
+    )
     evidence = json.loads(row["evidence"])
     from html import escape
 
@@ -138,7 +140,7 @@ def export(row):
             f'<text x="8" y="{y}">{escape(str(r["segment"]))}</text><rect x="175" y="{y - 12}" height="14" width="{290 * r["adverse1"] / maximum}" fill="#28786a"/><text x="475" y="{y}">{r["adverse1"]}</text>'
         )
     chart = (
-        '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320"><title>Current adverse order count</title><text x="8" y="22">Current adverse orders by segment (top ten)</text>'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320"><title>{translate("Current adverse order count")}</title><text x="8" y="22">{translate("Current adverse orders by segment (top ten)")}</text>'
         + "".join(bars)
         + "</svg>"
     )

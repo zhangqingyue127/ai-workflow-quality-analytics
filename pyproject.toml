@@ -11,5 +11,8 @@ dependencies = {file = ["requirements.txt"]}
 [tool.setuptools]
 packages = ["workflow"]
 
+[tool.setuptools.package-data]
+workflow = ["zh.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -105,7 +105,7 @@ def test_investigation_reopen_revision_export(tmp_path):
 def test_apply_reset_and_explicit_save_on_fixture(tmp_path):
     database = tmp_path / "fixture.duckdb"
     build(FIXTURES, database)
-    script = f"from pathlib import Path\nfrom workflow.business_ui import render\nrender('Business Analytics',Path({str(database)!r}))"
+    script = f"from pathlib import Path\nimport streamlit as st\nst.session_state.english=True\nfrom workflow.business_ui import render\nrender('Business Analytics',Path({str(database)!r}))"
     app = AppTest.from_string(script, default_timeout=30).run()
 
     def button(label):

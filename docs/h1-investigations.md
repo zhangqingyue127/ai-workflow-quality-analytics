@@ -1,5 +1,17 @@
 # H1 · Three analyst investigations
 
+## 中文操作
+
+打开[本地看板](http://127.0.0.1:8517)，点击侧栏的 **打开调查工作台**。在 **打开已保存的调查** 下拉框中选择标题即可查看、编辑，并导出该记录。编辑完成后，点击表单底部的 **保存调查**。草稿只需标题和调查问题；复核时再补充解释、局限和后续指标。请先保存，再切换页面或语言。
+
+| 调查 | 操作与证据 |
+| --- | --- |
+| 整体延迟率变化 | 在“业务分析”中应用两个不重叠的等长时段，选择“州”和“延迟交付”，进入“分组比较”。区分总贡献、组内变化贡献和结构变化贡献，记录两期有效分母。 |
+| 延迟天数与低评分 | 在“客户体验”查看按延迟天数分组的全体订单，再看分州表。分母取有评价订单数，同时比较低分比例、覆盖率和 Wilson 区间上下限。 |
+| 调查优先级 | 在“分组比较”对照受影响订单数量、比率与累计占比。明确更关注当期问题规模还是两期变化，并写下用于验证的指标。 |
+
+## English instructions
+
 Open the [local dashboard](http://127.0.0.1:8517), select **Business Analytics**, and confirm the sidebar identifies the historical Olist snapshot. Synthetic demo records use a different local investigation database. If the service is stopped, run the command below from the project root.
 
 ```powershell
