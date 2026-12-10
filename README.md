@@ -1,10 +1,13 @@
-# AI Business Workflow – Data Quality, System Evaluation & Analytics
+# AI Business Workflow V2 · 电商履约分析与售后 AI 评测
+
+V2 用 DuckDB 和 SQL 分析巴西 Olist 订单，支持从履约指标下钻到州、卖家和脱敏订单。历史数据中，96,470 笔订单符合延迟率口径，其中 6,534 笔延迟。独立的合成售后工单用于模型评测。工程功能已交付至 M13，人工复核和发布签字仍待完成。
+
+V2 combines order-level delivery analysis with data quality investigations and after-sales AI evaluation. The dashboard has six workspaces and supports Chinese and English. [V2 progress](docs/v2_progress.md) · [操作指南 / Operating guide](docs/v2_operations.md) · [Automated test results](docs/qa/latest.json)
 
 看板默认中文。左侧 **English / 英文** 开关切换界面语言。要查看或保存调查，点击左侧 **打开调查工作台**，在 **打开已保存的调查** 中选择标题；填写后点击表单底部的 **保存调查**。切换语言前请先保存正在编辑的表单。
 
 The dashboard starts in Chinese. Use the **English / 英文** switch in the sidebar, then **Open investigation workbench** to create or reopen a draft. Save your form before switching languages. Original ticket messages and analyst notes retain their authored language.
 
-This project studies an e-commerce after-sales workflow. Real Olist records will support business analysis. Independently authored examples will support software tests and, in a later milestone, AI evaluation.
 
 ## Start the dashboard on Windows
 
@@ -35,14 +38,25 @@ The inventory command uses the Python standard library. Run the full suite with 
 ## Data layout
 
 - `data/synthetic/` holds a hand-built subset of Olist-style columns. Two fictional orders cover a delivered and reviewed order with multiple items and payment records, and a shipped order awaiting delivery.
-- `data/raw/` holds local real data. Download the archive from [Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and extract its CSVs here. Orders, customers, order items, payments and reviews are the five source tables for the planned analysis. Git ignores raw data.
+- `data/raw/` holds local real data. Download the archive from [Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and extract its CSVs here. The analysis uses five source tables covering orders, customers, order items, payments and reviews. Git ignores raw data.
 - `workflow/` holds Python code. `tests/` holds bootstrap checks. `docs/` holds milestone evidence and reusable templates.
 
 ## Milestones
 
 The [V2 baseline audit](docs/v2_baseline_audit.md) records the source reconciliation and review-score sensitivity. See [V2 progress](docs/v2_progress.md) for executed checks and the current milestone status.
 
-| Milestone | Planned scope |
+| V2 milestone | Delivered scope |
+| --- | --- |
+| M8 | Baseline audit and reconciliation of metric definitions |
+| M9 | Executive overview, business analytics and saved investigations |
+| M10 | Quality issue workbench, adjudication and audit history |
+| M11 | Annotation, blind review and benchmark freezing |
+| M12 | Versioned evaluation, regression checks and defect tracking |
+| M13 | Action tracking, workload scenarios and release evidence |
+
+### V1 foundation
+
+| Milestone | Scope |
 | --- | --- |
 | M0 | Local setup, documentation, data preparation and smoke tests |
 | M1 | Data quality rules and defect injection |
